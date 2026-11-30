@@ -18,7 +18,7 @@ COLUMNA = {"Hecho": "Hecho", "Backlog": "Backlog", "En curso": "En curso", "En r
 
 
 def tareas() -> pd.DataFrame:
-    return pd.read_csv(DOCS / "tareas.csv", dtype=str).fillna("")
+    return pd.read_csv(DOCS / "tareas.csv", dtype=str, encoding="utf-8-sig").fillna("")
 
 
 def tarjetas(t: pd.DataFrame) -> str:

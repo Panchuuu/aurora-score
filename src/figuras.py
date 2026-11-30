@@ -171,7 +171,7 @@ def drift():
 
 
 def gestion():
-    t = pd.read_csv(ruta("reportes").parent / "docs" / "tareas.csv")
+    t = pd.read_csv(ruta("reportes").parent / "docs" / "tareas.csv", encoding="utf-8-sig")
     t = t[t.sprint.isin(["S1", "S2"])]
     fig, ax = plt.subplots(figsize=(10, 4.4))
     x = np.arange(len(t))
